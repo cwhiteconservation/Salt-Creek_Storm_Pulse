@@ -90,3 +90,7 @@ The synthetic network was prepared in ArcGIS Pro and exported as a GeoPackage us
 - The synthetic network is DEM-derived and may differ from surveyed channels.
 - The model does not estimate physical velocity, channel depth, reach-scale discharge, flood depth, inundation, or return intervals.
 - This first version analyzes one storm and one gage-delineated basin.
+
+## Permanent archive
+
+- Zenodo DOI: [10.5281/zenodo.25583358](https://doi.org/10.5281/zenodo.25583358)
